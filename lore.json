@@ -1,0 +1,198 @@
+{
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "entries": [
+        {
+            "questId": "ef-001",
+            "zone": "elwynn-forest",
+            "title": "A Threat Within",
+            "article": "Northshire Abbey",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Northshire_Abbey",
+            "text": "Northshire Abbey, set in the hills of Elwynn Forest, is home to the Brotherhood of Northshire, the order of clerics, priests and paladins rebuilt here after the Second War. Today it also trains new defenders of Stormwind, while kobolds, wolves and Defias bandits press on the valley."
+        },
+        {
+            "questId": "ef-005",
+            "zone": "elwynn-forest",
+            "title": "Brotherhood of Thieves",
+            "article": "Defias Brotherhood",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Defias_Brotherhood",
+            "text": "The Defias Brotherhood grew out of the Stonemasons Guild, the craftsmen who rebuilt Stormwind City after the orcs left it in ruins. When the nobles would not pay what they owed, the guildmaster Edwin VanCleef led a riot, fled the city with his workers and turned them into bandits. Their red bandanas stand for the blood of the oppressed."
+        },
+        {
+            "questId": "ef-029",
+            "zone": "elwynn-forest",
+            "title": "Wanted: \"Hogger\"",
+            "article": "Hogger",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Hogger",
+            "text": "Hogger leads the Riverpaw gnolls in southwestern Elwynn Forest, and through his pack he serves the Defias Brotherhood's ends. As one of the first elite foes a young adventurer meets, the hulking brute has humbled many who took him lightly."
+        },
+        {
+            "questId": "ef-032",
+            "zone": "elwynn-forest",
+            "title": "Report to Gryan Stoutmantle",
+            "article": "Gryan Stoutmantle",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Gryan_Stoutmantle",
+            "text": "Gryan Stoutmantle is a paladin of the Silver Hand who left the battlefields of Lordaeron when he heard the Defias had overrun Westfall. With no soldiers coming from Stormwind, he founded the People's Militia at Sentinel Hill and recruits young adventurers to drive the Brotherhood out."
+        },
+        {
+            "questId": "dm-001",
+            "zone": "dun-morogh",
+            "title": "Dwarven Outfitters",
+            "article": "Coldridge Valley",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Coldridge_Valley",
+            "text": "Coldridge Valley lies in the southwest corner of Dun Morogh, closed in by mountains except for a single pass to the northeast. Young dwarves and gnomes start out here, defending the valley's camps against troggs, Frostmane trolls and wild beasts before they are sent on toward Kharanos and Ironforge."
+        },
+        {
+            "questId": "dm-002",
+            "zone": "dun-morogh",
+            "title": "A New Threat",
+            "article": "Trogg",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Trogg",
+            "text": "Troggs are brutish, slow-witted cave dwellers, distant kin of the dwarves. They lay buried for ages until dwarven diggers opened ancient titan sites, and since then they have tunneled up through the earth to fall on their dwarven cousins."
+        },
+        {
+            "questId": "dm-006",
+            "zone": "dun-morogh",
+            "title": "A Refugee's Quandary",
+            "article": "Gnomeregan",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Gnomeregan",
+            "text": "Felix is one of the gnomes who escaped Gnomeregan. When troggs overran the city, its leaders flooded the lower halls with radiation to stop them; the poison killed far more gnomes than troggs, and the survivors fled to the dwarves of Ironforge."
+        },
+        {
+            "questId": "dm-007",
+            "zone": "dun-morogh",
+            "title": "The Troll Cave",
+            "article": "Frostmane tribe",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Frostmane_tribe",
+            "text": "The Frostmane are ice trolls who ruled the frozen land of Dun Morogh until dwarven armies took it from them and pushed them into the hills. With Ironforge busy fighting troggs and the Alliance's wars, they raid ever more boldly, hoping to win their old home back."
+        },
+        {
+            "questId": "dm-031",
+            "zone": "dun-morogh",
+            "title": "Operation Recombobulation",
+            "article": "Gnomeregan",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Gnomeregan",
+            "text": "When Gnomeregan's leaders vented radiation into the city to stop the troggs, many gnomes who lived through the poison were twisted into leper gnomes: mindless, hostile, and still haunting their lost home."
+        },
+        {
+            "questId": "wf-016",
+            "zone": "westfall",
+            "title": "Red Leather Bandanas",
+            "article": "Defias Brotherhood",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Defias_Brotherhood",
+            "text": "Defias bandits wear red bandanas to defy Stormwind's nobles: the red stands for the blood the oppressed have shed."
+        },
+        {
+            "questId": "wf-025",
+            "zone": "westfall",
+            "title": "The Defias Brotherhood",
+            "article": "Defias Brotherhood",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Defias_Brotherhood",
+            "text": "The Defias Brotherhood made its home in Westfall, a poor farming region the Stormwind Army can barely protect. At its core are the stonemasons who rebuilt the capital, were never paid, and swore revenge on the kingdom."
+        },
+        {
+            "questId": "wf-031",
+            "zone": "westfall",
+            "title": "The Defias Brotherhood",
+            "article": "Edwin VanCleef",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Edwin_VanCleef",
+            "text": "The Stonemasons chose Edwin VanCleef as their guildmaster, and he was one of the architects who rebuilt Stormwind City. When the House of Nobles refused fair pay and disbanded the guild, he led his workers out of the city, drew on his training in stealth and made them into the Defias Brotherhood."
+        },
+        {
+            "questId": "wf-034",
+            "zone": "westfall",
+            "title": "The Legend of Stalvan",
+            "article": "Stalvan Mistmantle",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Stalvan_Mistmantle",
+            "text": "Stalvan Mistmantle once taught at the Moonbrook schoolhouse and worked as a private tutor. He fell for one of his students, Tilloa, though her parents had already promised her to another man, and the trail he left behind leads from Westfall to Duskwood."
+        },
+        {
+            "questId": "mu-001",
+            "zone": "mulgore",
+            "title": "The Hunt Begins",
+            "article": "Red Cloud Mesa",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Red_Cloud_Mesa",
+            "text": "Red Cloud Mesa is the high plain atop the cliffs of southern Mulgore, and Camp Narache at its northwest corner is the last safe ground on it. Young tauren prove themselves here by helping drive back the Bristleback quilboar, who grow thorny vines over every patch of land they seize."
+        },
+        {
+            "questId": "mu-025",
+            "zone": "mulgore",
+            "title": "Journey into Thunder Bluff",
+            "article": "Cairne Bloodhoof",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Cairne_Bloodhoof",
+            "text": "Cairne Bloodhoof, chieftain of the Bloodhoof, brought the tauren tribes together and leads them from Thunder Bluff. Thrall once guarded his people's caravan across the Barrens against centaur raiders, and in return Cairne pledged the tauren to the Horde and settled them in Mulgore."
+        },
+        {
+            "questId": "td-032",
+            "zone": "teldrassil",
+            "title": "Seek Redemption!",
+            "article": "Satyr",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Satyr",
+            "text": "Satyrs were once Highborne night elves. Their curse began ages ago with Xavius, whom the demon lord Sargeras remade into a goat-legged demon, and it spread to others hungry for power. Satyrs still serve the Burning Legion and harry their night elf cousins wherever they can."
+        },
+        {
+            "questId": "du-001",
+            "zone": "durotar",
+            "title": "Your Place In The World",
+            "article": "Durotar",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Durotar",
+            "text": "Durotar is a dry land of red rock on Kalimdor's eastern coast, named after Durotan, Thrall's father. Its young recruits go through their first rites in the Valley of Trials before the Horde trusts them with the dangers beyond."
+        },
+        {
+            "questId": "du-018",
+            "zone": "durotar",
+            "title": "Vile Familiars",
+            "article": "Burning Blade clan",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Burning_Blade_clan",
+            "text": "The Burning Blade was once an orc clan famed for its blademasters, until demonic corruption consumed it. Some of its members never let go and now worship demons for the Shadow Council; in Durotar they hide in caves and keep imps at their side."
+        },
+        {
+            "questId": "du-024",
+            "zone": "durotar",
+            "title": "Report to Sen'jin Village",
+            "article": "Sen'jin Village",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Sen'jin_Village",
+            "text": "Sen'jin Village on Durotar's southern coast is where the Darkspear trolls settled after Zalazane drove them from the Echo Isles. Vol'jin named it after his father Sen'jin, the old chieftain who fell to the murlocs while his people escaped their island home."
+        },
+        {
+            "questId": "du-035",
+            "zone": "durotar",
+            "title": "Zalazane",
+            "article": "Zalazane",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Zalazane",
+            "text": "Zalazane was a Darkspear witch doctor. After the tribe settled on the Echo Isles he reached for power, lost his mind to it, and used his voodoo to seize the islands for himself, so the free Darkspear had to flee to the mainland."
+        },
+        {
+            "questId": "du-040",
+            "zone": "durotar",
+            "title": "Vanquish the Betrayers",
+            "article": "Tiragarde Keep",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Tiragarde_Keep",
+            "text": "Grand Admiral Daelin Proudmoore raised Tiragarde Keep in haste when he brought his Kul Tiras fleet to Durotar to make war on the orcs. The admiral fell in that war, but soldiers he had held back, led by Lieutenant Benedict, have taken the damaged keep back and carry on his fight."
+        },
+        {
+            "questId": "du-049",
+            "zone": "durotar",
+            "title": "Skull Rock",
+            "article": "Skull Rock",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Skull_Rock",
+            "text": "Skull Rock is a cave in northeastern Durotar and one of the Burning Blade's hideouts in the region. The orc warlock Gazz'uz leads the cultists who gather inside."
+        },
+        {
+            "questId": "tb-034",
+            "zone": "the-barrens",
+            "title": "Serena Bloodfeather",
+            "article": "Serena Bloodfeather",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Serena_Bloodfeather",
+            "text": "Serena leads the Witchwing harpies of the Barrens. Rexxar killed her sister Bloodfeather, and Serena has been taking her revenge on Horde caravans ever since."
+        },
+        {
+            "questId": "tb-075",
+            "zone": "the-barrens",
+            "title": "Chen's Empty Keg",
+            "article": "Chen Stormstout",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Chen_Stormstout",
+            "text": "The keg belonged to Chen Stormstout, a wandering pandaren brewmaster who fought at Rexxar's side when Durotar was founded. Before he moved on, he taught his craft to the brewer who later trained Brewmaster Drohn, and his empty kegs still turn up across the Barrens."
+        }
+    ]
+}
