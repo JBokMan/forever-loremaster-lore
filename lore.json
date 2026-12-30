@@ -35,6 +35,15 @@
             "text": "Gryan Stoutmantle is a paladin of the Silver Hand who left the battlefields of Lordaeron when he heard the Defias had overrun Westfall. With no soldiers coming from Stormwind, he founded the People's Militia at Sentinel Hill and recruits young adventurers to drive the Brotherhood out."
         },
         {
+            "questId": "ef-052",
+            "zone": "elwynn-forest",
+            "title": "Rare Books",
+            "article": "Northshire Abbey (WC1 Orc)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Northshire_Abbey_(WC1_Orc)",
+            "from": "Warcraft: Orcs & Humans, Orc campaign, mission 8: Northshire Abbey",
+            "text": "Northshire Abbey once held a dangerous prisoner. During the First War its people unmasked the half-orc Garona, the Horde's best spy, and locked her up. Orgrim Doomhammer, the new warchief, feared for the secrets she carried and came to free her, and he meant to leave the abbey in ruins."
+        },
+        {
             "questId": "dm-001",
             "zone": "dun-morogh",
             "title": "Dwarven Outfitters",
@@ -75,6 +84,15 @@
             "text": "When Gnomeregan's leaders vented radiation into the city to stop the troggs, many gnomes who lived through the poison were twisted into leper gnomes: mindless, hostile, and still haunting their lost home."
         },
         {
+            "questId": "wf-013",
+            "zone": "westfall",
+            "title": "The People's Militia",
+            "article": "Goldshire and Moonbrook (WC1 Orc)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Goldshire_and_Moonbrook_(WC1_Orc)",
+            "from": "Warcraft: Orcs & Humans, Orc campaign, mission 11: Goldshire and Moonbrook",
+            "text": "Moonbrook mattered enough in the First War to be marked for destruction. Together with Goldshire it was the last thing standing between the Horde and Stormwind Keep. Orgrim Doomhammer had both towns torn down to cut King Llane off from his people before the final assault."
+        },
+        {
             "questId": "wf-016",
             "zone": "westfall",
             "title": "Red Leather Bandanas",
@@ -99,12 +117,40 @@
             "text": "The Stonemasons chose Edwin VanCleef as their guildmaster, and he was one of the architects who rebuilt Stormwind City. When the House of Nobles refused fair pay and disbanded the guild, he led his workers out of the city, drew on his training in stealth and made them into the Defias Brotherhood."
         },
         {
-            "questId": "wf-034",
+            "questId": "wf-054",
             "zone": "westfall",
-            "title": "The Legend of Stalvan",
-            "article": "Stalvan Mistmantle",
-            "articleUrl": "https://wowpedia.fandom.com/wiki/Stalvan_Mistmantle",
-            "text": "Stalvan Mistmantle once taught at the Moonbrook schoolhouse and worked as a private tutor. He fell for one of his students, Tilloa, though her parents had already promised her to another man, and the trail he left behind leads from Westfall to Duskwood."
+            "title": "Destruction in Deadmines",
+            "article": "The Dead Mines (WC1 Human)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/The_Dead_Mines_(WC1_Human)",
+            "from": "Warcraft: Orcs & Humans, Human campaign, mission 4: The Dead Mines",
+            "text": "The great knight Anduin Lothar once vanished in these mines while looking for a lost holy book. He had been gone for some twenty months when, during the First War, the Abbot of Northshire saw him in a vision, wounded and calling for help. King Llane sent soldiers and healers down, and they had to fight a band of ogres to reach him."
+        },
+        {
+            "questId": "tg-024",
+            "zone": "tirisfal-glades",
+            "title": "The Mills Overrun",
+            "article": "Ravages of the Plague (WC3 Human)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Ravages_of_the_Plague_(WC3_Human)",
+            "from": "Warcraft III: Reign of Chaos, Human campaign, chapter 3: Ravages of the Plague",
+            "text": "In the Third War the plague hid in Lordaeron's grain. Following the sickness from village to village along the King's Road, Prince Arthas and Jaina Proudmoore ran into walking skeletons and found a granary with dying land all around it. The crates there bore the seal of Andorhal, which supplied the whole north."
+        },
+        {
+            "questId": "tg-078",
+            "zone": "tirisfal-glades",
+            "title": "A Token of Good Faith",
+            "article": "The Fall of Silvermoon (WC3 Undead)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/The_Fall_of_Silvermoon_(WC3_Undead)",
+            "from": "Warcraft III: Reign of Chaos, Undead campaign, chapter 5: The Fall of Silvermoon",
+            "text": "Sylvanas Windrunner was Ranger-General of the high elves and fought Arthas and his undead again and again as they closed in on Silvermoon. When he cut her down at last, she asked only for a clean death. In revenge for her stubborn fight he refused, raised her as a banshee and made her serve the Lich King."
+        },
+        {
+            "questId": "tg-088",
+            "zone": "tirisfal-glades",
+            "title": "The Cult of the Damned",
+            "article": "Trudging through the Ashes (WC3 Undead)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Trudging_through_the_Ashes_(WC3_Undead)",
+            "from": "Warcraft III: Reign of Chaos, Undead campaign, chapter 1: Trudging through the Ashes",
+            "text": "The Cult of the Damned knows how to hide. When the undead overran Lordaeron, its acolytes lived among the townsfolk, dressed as plain villagers. Their master Kel'Thuzad had told them that someone would come for them. It was Prince Arthas, who had killed his own father, the king."
         },
         {
             "questId": "mu-001",
@@ -121,6 +167,24 @@
             "article": "Cairne Bloodhoof",
             "articleUrl": "https://wowpedia.fandom.com/wiki/Cairne_Bloodhoof",
             "text": "Cairne Bloodhoof, chieftain of the Bloodhoof, brought the tauren tribes together and leads them from Thunder Bluff. Thrall once guarded his people's caravan across the Barrens against centaur raiders, and in return Cairne pledged the tauren to the Horde and settled them in Mulgore."
+        },
+        {
+            "questId": "mu-072",
+            "zone": "mulgore",
+            "title": "Our Ancient Enemy",
+            "article": "Old Hatreds (WC3 Orc)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Old_Hatreds_(WC3_Orc)",
+            "from": "Warcraft III: The Frozen Throne, Bonus campaign, act 2: Old Hatreds",
+            "text": "Baine Bloodhoof was himself once held prisoner by the centaur. They raided his village and dragged him off alive, and his father Cairne had all but given him up when the beastmaster Rexxar found their camp and brought him home. In thanks the old chief stood by the Horde against the human fleet of Admiral Proudmoore."
+        },
+        {
+            "questId": "mu-077",
+            "zone": "mulgore",
+            "title": "Drive Them Out",
+            "article": "The Long March (WC3 Orc)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/The_Long_March_(WC3_Orc)",
+            "from": "Warcraft III: Reign of Chaos, Orc campaign, chapter 2: The Long March",
+            "text": "Centaur herds chased the Bloodhoof tauren across the Barrens on their way to Mulgore. Thrall's orcs guarded the slow kodo caravan from one oasis to the next. At the pass into Mulgore the pursuers almost had them, until Cairne Bloodhoof stamped so hard that the rocks came down and sealed the way behind them."
         },
         {
             "questId": "td-032",
@@ -155,6 +219,15 @@
             "text": "Sen'jin Village on Durotar's southern coast is where the Darkspear trolls settled after Zalazane drove them from the Echo Isles. Vol'jin named it after his father Sen'jin, the old chieftain who fell to the murlocs while his people escaped their island home."
         },
         {
+            "questId": "du-033",
+            "zone": "durotar",
+            "title": "Minshina's Skull",
+            "article": "The Fires Down Below (WC3 demo)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/The_Fires_Down_Below_(WC3_demo)",
+            "from": "Warcraft III: Reign of Chaos, Prologue campaign, chapter 4: The Fires Down Below",
+            "text": "Sen'jin led the Darkspear trolls, and he had foreseen in a vision that Thrall would take them away from their island. Murlocs held both of them underground, to be sacrificed to a witch of the sea. Thrall broke out but came too late for Sen'jin, who used his last words to send him on his way. The Darkspear left with Thrall and joined the Horde."
+        },
+        {
             "questId": "du-035",
             "zone": "durotar",
             "title": "Zalazane",
@@ -179,6 +252,42 @@
             "text": "Skull Rock is a cave in northeastern Durotar and one of the Burning Blade's hideouts in the region. The orc warlock Gazz'uz leads the cultists who gather inside."
         },
         {
+            "questId": "du-090",
+            "zone": "durotar",
+            "title": "Forgotten Loa Idols",
+            "article": "To Tame a Land (WC3 Orc)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/To_Tame_a_Land_(WC3_Orc)",
+            "from": "Warcraft III: The Frozen Throne, Bonus campaign, act 1: To Tame a Land",
+            "text": "Human warships once shelled the Darkspear villages on the Echo Isles. Thrall sent the wanderer Rexxar to warn the trolls, and with Vol'jin's batriders he sank five of the battleships. Then he lit five signal fires across the isles, and the tribe sailed to the mainland to build a new village there."
+        },
+        {
+            "questId": "rr-048",
+            "zone": "redridge-mountains",
+            "title": "Blackrock Blockade",
+            "article": "The Red Ridge Mountains (WC1 Orc)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/The_Red_Ridge_Mountains_(WC1_Orc)",
+            "from": "Warcraft: Orcs & Humans, Orc campaign, mission 5: The Red Ridge Mountains",
+            "text": "Orcs and humans fought over Redridge in the First War. The Horde had only just set up an outpost near the mountains when soldiers of the kingdom laid siege to it. An orc force backed by raiders was sent to win it back, with orders to find the human camp behind the attack and leave nothing of it standing."
+        },
+        {
+            "questId": "sf-035",
+            "zone": "silverpine-forest",
+            "title": "Border Crossings",
+            "article": "Misconceptions (WC3 Blood Elf)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Misconceptions_(WC3_Blood_Elf)",
+            "from": "Warcraft III: The Frozen Throne, Alliance campaign, chapter 1: Misconceptions",
+            "text": "What was left of the Alliance fought the Scourge for the ruins of Dalaran. Grand Marshal Garithos stopped an undead force that had come south through Silverpine, but he had no respect for elves. He left Prince Kael'thas and his warriors behind to repair observatories, and the prince accepted boats from Lady Vashj's naga to get it done."
+        },
+        {
+            "questId": "tb-014",
+            "zone": "the-barrens",
+            "title": "Report to Kadrak",
+            "article": "Cry of the Warsong (WC3 Orc)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Cry_of_the_Warsong_(WC3_Orc)",
+            "from": "Warcraft III: Reign of Chaos, Orc campaign, chapter 3: Cry of the Warsong",
+            "text": "The Warsong clan was sent into the forest north of the Barrens to build a settlement because Thrall no longer trusted its leader to control himself. Near the Stonetalon Mountains, Grom Hellscream had attacked Jaina Proudmoore's people although Thrall had forbidden it. Grom said it felt like the old days and then apologized, but Thrall would not take the risk again."
+        },
+        {
             "questId": "tb-034",
             "zone": "the-barrens",
             "title": "Serena Bloodfeather",
@@ -193,6 +302,446 @@
             "article": "Chen Stormstout",
             "articleUrl": "https://wowpedia.fandom.com/wiki/Chen_Stormstout",
             "text": "The keg belonged to Chen Stormstout, a wandering pandaren brewmaster who fought at Rexxar's side when Durotar was founded. Before he moved on, he taught his craft to the brewer who later trained Brewmaster Drohn, and his empty kegs still turn up across the Barrens."
+        },
+        {
+            "questId": "tb-154",
+            "zone": "the-barrens",
+            "title": "Journey to the Crossroads",
+            "article": "Landfall (WC3 Orc)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Landfall_(WC3_Orc)",
+            "from": "Warcraft III: Reign of Chaos, Orc campaign, chapter 1: Landfall",
+            "text": "The orcs came ashore in the Barrens as castaways. Their stolen ships lay broken along the coast, and Thrall had to gather his people one crew at a time. On the way he met his first quilboar and centaur, and also Cairne Bloodhoof, a tauren chief who knew of an Oracle in the distant north."
+        },
+        {
+            "questId": "og-107",
+            "zone": "orgrimmar",
+            "title": "What the Wind Carries",
+            "article": "By Demons Be Driven (WC3 Orc)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/By_Demons_Be_Driven_(WC3_Orc)",
+            "from": "Warcraft III: Reign of Chaos, Orc campaign, chapter 8: By Demons Be Driven",
+            "text": "Thrall once had to make war on Grom Hellscream, whom he loved like a brother. Demon blood had bound Grom to the Burning Legion, so Thrall trapped his spirit in a soul gem and carried it to Jaina Proudmoore's camp to be cleansed. Grom came back to himself, said he was sorry and went with Thrall to face the demon lord Mannoroth."
+        },
+        {
+            "questId": "og-108",
+            "zone": "orgrimmar",
+            "title": "The Champion of the Horde",
+            "article": "To Tame a Land (WC3 Orc)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/To_Tame_a_Land_(WC3_Orc)",
+            "from": "Warcraft III: The Frozen Throne, Bonus campaign, act 1: To Tame a Land",
+            "text": "Rexxar, half orc and half ogre, had turned his back on every people and lived with his bear Misha. He came to Orgrimmar only because a dying orc had asked him to bring Thrall a report. Thrall offered him a home, and Rexxar, who would not live on another's kindness, began to earn it with work for the Horde."
+        },
+        {
+            "questId": "uc-085",
+            "zone": "undercity",
+            "title": "Crest of Lordaeron",
+            "article": "King Arthas (WC3 Undead)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/King_Arthas_(WC3_Undead)",
+            "from": "Warcraft III: The Frozen Throne, Scourge campaign, chapter 1: King Arthas",
+            "text": "After the Burning Legion's defeat, three dreadlords still sat in Lordaeron's capital and waited for orders that never came. Arthas broke down the gate, drove them out and named himself king. His first deed under that title was to hunt down the last human refugees before they could reach the mountain passes."
+        },
+        {
+            "questId": "uc-096",
+            "zone": "undercity",
+            "title": "An Unholy Alliance",
+            "article": "Dreadlord's Fall (WC3 Undead)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Dreadlord's_Fall_(WC3_Undead)",
+            "from": "Warcraft III: The Frozen Throne, Scourge campaign, chapter 5: Dreadlord's Fall",
+            "text": "Varimathras was once one of three dreadlords who held the Plaguelands. Then Sylvanas Windrunner defeated him and forced him into her service, and he showed her where to find his brother Detheroc. Her banshees slipped into the bodies of two human soldiers, who had the gates opened from within. In the battle that followed, Detheroc cursed his brother as a traitor."
+        },
+        {
+            "questId": "sw-146",
+            "zone": "stormwind",
+            "title": "A Friend of the Family",
+            "article": "Arthas' Betrayal (WC3 Human)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Arthas'_Betrayal_(WC3_Human)",
+            "from": "Warcraft III: Reign of Chaos, Human campaign, cinematic: Arthas' Betrayal",
+            "text": "King Terenas was murdered in his own throne room. The capital greeted his son Arthas with bells and flower petals, and the king welcomed him as a victor. Arthas told him that the burden of the crown was no longer his, and drove his runeblade through him."
+        },
+        {
+            "questId": "sw-168",
+            "zone": "stormwind",
+            "title": "Reading Room",
+            "article": "Stormwind Keep (WC1 Orc)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Stormwind_Keep_(WC1_Orc)",
+            "from": "Warcraft: Orcs & Humans, Orc campaign, mission 12: Stormwind Keep",
+            "text": "Stormwind Keep fell at the end of the First War. Doomhammer's orcs brought up catapults and wolfriders, King Llane died, and the fortress was destroyed. Anduin Lothar gathered those who were left and led them north to Lordaeron to get ready for the Horde's next attack."
+        },
+        {
+            "questId": "wl-025",
+            "zone": "wetlands",
+            "title": "Nek'rosh's Gambit",
+            "article": "Grim Batol (WC2 Human)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Grim_Batol_(WC2_Human)",
+            "from": "Warcraft II: Tides of Darkness, Human campaign, mission 7: Grim Batol",
+            "text": "In the Second War, Grim Batol was the Horde's main base for refining oil in Khaz Modan. Lord Lothar ordered an attack on it, believing that the orcs would then have no reason to stay in the region. The Alliance destroyed the refineries, but other orcs held out below ground, and Grim Batol stayed theirs until after the war."
+        },
+        {
+            "questId": "wl-029",
+            "zone": "wetlands",
+            "title": "Fall of Dun Modr",
+            "article": "Tol Barad (WC2 Human)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Tol_Barad_(WC2_Human)",
+            "from": "Warcraft II: Tides of Darkness, Human campaign, mission 5: Tol Barad",
+            "text": "Dun Modr, an old dwarven city, already lay in ruins in the Second War, and the orcs had an outpost beside it. From there they threw back the Alliance's attacks and laid waste to the farms around. Alliance troops first had to win back the nearby island of Tol Barad before they could strike at the outpost."
+        },
+        {
+            "questId": "hf-001",
+            "zone": "hillsbrad-foothills",
+            "title": "Time To Strike",
+            "article": "Ambush at Tarren Mill (WC2 Human)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Ambush_at_Tarren_Mill_(WC2_Human)",
+            "from": "Warcraft II: Tides of Darkness, Human campaign, mission 2: Ambush at Tarren Mill",
+            "text": "The high elves of Silvermoon joined the Alliance because of what happened near Tarren Mill. They had sent archers to find out how dangerous the orcs really were, and the Horde ambushed them and locked them in a camp close by. King Terenas had them freed, and their people took up arms at his side."
+        },
+        {
+            "questId": "hf-019",
+            "zone": "hillsbrad-foothills",
+            "title": "The Crown of Will",
+            "article": "The Dark Lady (WC3 Undead)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/The_Dark_Lady_(WC3_Undead)",
+            "from": "Warcraft III: The Frozen Throne, Scourge campaign, chapter 3: The Dark Lady",
+            "text": "The ogre warlord Mug'thol was readying his warriors for battle when Sylvanas Windrunner took an interest in him. She had just shaken off the Lich King, and her handful of banshees and ghouls was no match for the dreadlord Varimathras. So she had Mug'thol possessed, and his ogres marched for her."
+        },
+        {
+            "questId": "hf-043",
+            "zone": "hillsbrad-foothills",
+            "title": "Soothing Turtle Bisque",
+            "article": "Southshore (WC2 Human)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Southshore_(WC2_Human)",
+            "from": "Warcraft II: Tides of Darkness, Human campaign, mission 3: Southshore",
+            "text": "Southshore was a naval base in the Second War. The elves of Quel'Thalas had just promised their army to the Alliance and sent a fleet of destroyers as a first sign of good faith. Admiral Daelin Proudmoore had a shipyard built here to receive them, in a hurry, because a hidden orc base was thought to lie off the coast."
+        },
+        {
+            "questId": "am-012",
+            "zone": "alterac-mountains",
+            "title": "Heart of Disruption",
+            "article": "The Siege of Dalaran (WC3 Undead)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/The_Siege_of_Dalaran_(WC3_Undead)",
+            "from": "Warcraft III: Reign of Chaos, Undead campaign, chapter 7: The Siege of Dalaran",
+            "text": "Dalaran saw the Scourge coming and raised auras meant to destroy any undead who tried to cross them. Three archmages kept the spell alive, so the death knight Arthas went into the city and killed them one after another. The last was Antonidas, and once he was dead, the lich Kel'Thuzad took the Book of Medivh."
+        },
+        {
+            "questId": "am-013",
+            "zone": "alterac-mountains",
+            "title": "Friend of the Kirin Tor",
+            "article": "The Ruins of Dalaran (WC3 Night Elf)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/The_Ruins_of_Dalaran_(WC3_Night_Elf)",
+            "from": "Warcraft III: The Frozen Throne, Sentinel campaign, chapter 7: The Ruins of Dalaran",
+            "text": "Illidan used the ruins of Dalaran for a spell so strong that it was breaking up another continent, Northrend. His brother Malfurion felt the land tearing and marched on the city with the warden Maiev and Prince Kael'thas. They killed the naga summoners in time, and the gem that fed the spell burst."
+        },
+        {
+            "questId": "am-020",
+            "zone": "alterac-mountains",
+            "title": "Opportunistic Education",
+            "article": "Under the Burning Sky (WC3 Undead)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Under_the_Burning_Sky_(WC3_Undead)",
+            "from": "Warcraft III: Reign of Chaos, Undead campaign, chapter 8: Under the Burning Sky",
+            "text": "On a hill above Dalaran the lich Kel'Thuzad used the stolen Book of Medivh to call the demon lord Archimonde into the world. The wizards attacked in force to break the ritual, but the death knight Arthas held them off until it was done. Before he let his invasion begin, Archimonde destroyed their city as a warning."
+        },
+        {
+            "questId": "am-028",
+            "zone": "alterac-mountains",
+            "title": "Noble Deaths",
+            "article": "Betrayal and the Destruction of Alterac (WC2 Human)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Betrayal_and_the_Destruction_of_Alterac_(WC2_Human)",
+            "from": "Warcraft II: Tides of Darkness, Human campaign, mission 11: Betrayal and the Destruction of Alterac",
+            "text": "The kingdom of Alterac was destroyed for treason. Its ruler, Lord Perenolde, had sided with the Horde from the start of the Second War and had even told the orcs which way a band of elven archers would take past Tarren Mill. When the Alliance found out, it freed his prisoners, marched on his capital and left the nation in ruins."
+        },
+        {
+            "questId": "am-031",
+            "zone": "alterac-mountains",
+            "title": "Baron's Demise",
+            "article": "The Defense of Strahnbrad (WC3 Human)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/The_Defense_of_Strahnbrad_(WC3_Human)",
+            "from": "Warcraft III: Reign of Chaos, Human campaign, chapter 1: The Defense of Strahnbrad",
+            "text": "Strahnbrad belonged to Lordaeron when Blackrock orcs came to carry its people off as slaves. Uther sent the king's son, Prince Arthas, to protect the village while he himself moved against the raiders' camp. Arthas cut down the slave master and held Strahnbrad, but some of its people had already been taken."
+        },
+        {
+            "questId": "st-023",
+            "zone": "stonetalon-mountains",
+            "title": "Ordanus",
+            "article": "The Blood of Mannoroth (WC3 Orc)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/The_Blood_of_Mannoroth_(WC3_Orc)",
+            "from": "Warcraft III: Reign of Chaos, Orc campaign, interlude: The Blood of Mannoroth",
+            "text": "The Burning Legion wanted the demigod Cenarius dead before it invaded Kalimdor, but he seldom showed himself. The dreadlord Tichondrius saw a way, because the orcs had lately ravaged Ashenvale and roused the demigod's anger. On his advice the pit lord Mannoroth let his own blood run into a forest pool, to lure the orcs there and make them strong enough to kill Cenarius."
+        },
+        {
+            "questId": "st-036",
+            "zone": "stonetalon-mountains",
+            "title": "Bloodfury Bloodline",
+            "article": "Where Wyverns Dare (WC3 Orc)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Where_Wyverns_Dare_(WC3_Orc)",
+            "from": "Warcraft III: Reign of Chaos, Orc campaign, chapter 6: Where Wyverns Dare",
+            "text": "Harpies claimed Stonetalon Peak as their own when Thrall came there, and they caught the local wyverns in nets and kept them as slaves. Thrall and the tauren chieftain Cairne Bloodhoof stormed their lair, killed them and set the wyverns free. After that the wyverns carried orc shamans into battle against the humans who held the summit."
+        },
+        {
+            "questId": "as-030",
+            "zone": "ashenvale",
+            "title": "The Branch of Cenarius",
+            "article": "The Hunter of Shadows (WC3 Orc)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/The_Hunter_of_Shadows_(WC3_Orc)",
+            "from": "Warcraft III: Reign of Chaos, Orc campaign, chapter 5: The Hunter of Shadows",
+            "text": "Cenarius raised the trees themselves against the orcs who were cutting down Ashenvale, and he let the felled ones grow back at once. Grom Hellscream could not beat him by strength of arms. He drank from a pool tainted with demon blood, over his own warriors' warnings, and killed the demigod in the rage it gave him."
+        },
+        {
+            "questId": "as-044",
+            "zone": "ashenvale",
+            "title": "Journey to Stonetalon Peak",
+            "article": "The Oracle (WC3 Orc)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/The_Oracle_(WC3_Orc)",
+            "from": "Warcraft III: Reign of Chaos, Orc campaign, chapter 7: The Oracle",
+            "text": "Thrall went into the caverns of Stonetalon Peak to ask an Oracle about the destiny of his people. Instead he found Jaina Proudmoore with her soldiers, and a prophet who had lured them both there. The prophet told them that Lordaeron was lost, that the Burning Legion was coming for Kalimdor, and that orcs and humans would have to fight side by side."
+        },
+        {
+            "questId": "as-064",
+            "zone": "ashenvale",
+            "title": "Warsong Supplies",
+            "article": "The Spirits of Ashenvale (WC3 Orc)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/The_Spirits_of_Ashenvale_(WC3_Orc)",
+            "from": "Warcraft III: Reign of Chaos, Orc campaign, chapter 4: The Spirits of Ashenvale",
+            "text": "Grom Hellscream took felling trees for Thrall's new settlement as an insult to his warriors. His orcs heard voices among the trunks and feared the forest was haunted, until night elf huntresses struck from the shadows. Hellscream had never met fighters like them, and he had their sacred trees cut down all the same."
+        },
+        {
+            "questId": "as-089",
+            "zone": "ashenvale",
+            "title": "Slowing the Orc Advance",
+            "article": "Enemies at the Gate (WC3 Night Elf)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Enemies_at_the_Gate_(WC3_Night_Elf)",
+            "from": "Warcraft III: Reign of Chaos, Night Elf campaign, chapter 1: Enemies at the Gate",
+            "text": "To the night elves, the orcs were the ones who had killed Cenarius. When Tyrande Whisperwind found orcs and humans building a camp together in Ashenvale, she attacked them both, although they had come to hunt demons. She had hardly won when demons and undead overran what was left of the camp, and her own warriors had to flee among the trees."
+        },
+        {
+            "questId": "dw-007",
+            "zone": "duskwood",
+            "title": "The Legend of Stalvan",
+            "article": "Stalvan Mistmantle",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Stalvan_Mistmantle",
+            "text": "Stalvan Mistmantle once taught at the Moonbrook schoolhouse and worked as a private tutor. He fell for one of his students, Tilloa, though her parents had already promised her to another man, and the trail he left behind leads from Westfall to Duskwood."
+        },
+        {
+            "questId": "dw-076",
+            "zone": "duskwood",
+            "title": "Supplies for Nethergarde",
+            "article": "The Battle for Nethergarde (WC2 Human)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/The_Battle_for_Nethergarde_(WC2_Human)",
+            "from": "Warcraft II: Beyond the Dark Portal, Human campaign, mission 2: The Battle for Nethergarde",
+            "text": "Orcs from Draenor rebuilt the Dark Portal and laid siege to Nethergarde Keep. Dragons fought beside them of their own free will, led by the great black dragon Deathwing. Danath Trollbane raised an army in Stormwind to relieve the keep, and the Horde was beaten before it could seize the Black Morass around it."
+        },
+        {
+            "questId": "ah-007",
+            "zone": "arathi-highlands",
+            "title": "Sigil of Trollbane",
+            "article": "The Fall of Stromgarde (WC2 Orc)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/The_Fall_of_Stromgarde_(WC2_Orc)",
+            "from": "Warcraft II: Tides of Darkness, Orc campaign, mission 7: The Fall of Stromgarde",
+            "text": "In the Second War the Horde wanted to strike far to the north, but the defenders of Stromgarde were still in its way. A human fleet had even seized orc transport ships in the waters south of the city. The orcs' orders were to win those ships back first and leave Stromgarde in ruins after that."
+        },
+        {
+            "questId": "dwm-003",
+            "zone": "dustwallow-marsh",
+            "title": "Overlord Mok'Morokk's Concern",
+            "article": "Old Hatreds (WC3 Orc)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Old_Hatreds_(WC3_Orc)",
+            "from": "Warcraft III: The Frozen Throne, Bonus campaign, act 2: Old Hatreds",
+            "text": "Only the strongest may lead the Stonemaul ogres. Rexxar, who has ogre blood himself, ran the clan's gauntlet to become one of them and then asked them to help the orcs. When their warlord Kor'gall laughed in his face, Rexxar challenged him to single combat. He won, and the Stonemaul marched for the Horde."
+        },
+        {
+            "questId": "dwm-040",
+            "zone": "dustwallow-marsh",
+            "title": "Daelin's Men",
+            "article": "A Blaze of Glory (WC3 Orc)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/A_Blaze_of_Glory_(WC3_Orc)",
+            "from": "Warcraft III: The Frozen Throne, Bonus campaign, act 3: A Blaze of Glory",
+            "text": "Admiral Daelin Proudmoore brought a war fleet from Kul Tiras to Theramore, set on wiping out the orcs. His daughter Jaina wanted none of it. She told the Horde where to find ships and asked only that it spare her soldiers, who had to obey him. The admiral died when his stronghold was stormed, still certain that orcs could not change."
+        },
+        {
+            "questId": "hl-039",
+            "zone": "hinterlands",
+            "title": "Return to Primal Torntusk",
+            "article": "Raid at Hillsbrad (WC2 Orc)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Raid_at_Hillsbrad_(WC2_Orc)",
+            "from": "Warcraft II: Tides of Darkness, Orc campaign, mission 2: Raid at Hillsbrad",
+            "text": "Forest trolls have fought beside the Horde before. Early in the Second War humans captured their warlord Zul'jin and his warband and held them near Hillsbrad. Orgrim Doomhammer had them freed so that the trolls would be in his debt, and they repaid him by joining his war."
+        },
+        {
+            "questId": "az-035",
+            "zone": "azshara",
+            "title": "Slay the Spitelash",
+            "article": "Rise of the Naga (WC3 Night Elf)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Rise_of_the_Naga_(WC3_Night_Elf)",
+            "from": "Warcraft III: The Frozen Throne, Sentinel campaign, chapter 1: Rise of the Naga",
+            "text": "Nendis was a night elf port on this coast until Illidan's new followers came for it: the naga, a serpent folk from the sea. They razed the town and set fire to its boats so that nobody could follow their master. His former jailer, the warden Maiev Shadowsong, saved a few ships from the flames and sailed after him."
+        },
+        {
+            "questId": "az-085",
+            "zone": "azshara",
+            "title": "Beneath Nordrassil",
+            "article": "Eternity's End (WC3 Night Elf)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Eternity's_End_(WC3_Night_Elf)",
+            "from": "Warcraft III: Reign of Chaos, Night Elf campaign, cinematic: Eternity's End",
+            "text": "Night elves, humans and orcs fought side by side against the demon lord Archimonde, but it was the World Tree Nordrassil that brought him down. Malfurion Stormrage turned the tree's fury and a host of nature spirits on him, and he fell in one devastating blast. Victory cost the night elves their immortality. The tree's roots were hurt as well, though they were said to mend with time."
+        },
+        {
+            "questId": "fw-015",
+            "zone": "felwood",
+            "title": "Verifying the Corruption",
+            "article": "Daughters of the Moon (WC3 Night Elf)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Daughters_of_the_Moon_(WC3_Night_Elf)",
+            "from": "Warcraft III: Reign of Chaos, Night Elf campaign, chapter 2: Daughters of the Moon",
+            "text": "The night the Burning Legion returned, infernals crashed down on the forests at the foot of Mount Hyjal. Archimonde, who led the demons, had the night elf priestess Tyrande Whisperwind cornered, but she vanished from sight before his guards could reach her. While she crept past the patrols until dawn, they set fire to the trees and laid curses on them to sap her people's strength."
+        },
+        {
+            "questId": "fw-050",
+            "zone": "felwood",
+            "title": "The Source of the Corruption",
+            "article": "A Destiny of Flame and Sorrow (WC3 Night Elf)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/A_Destiny_of_Flame_and_Sorrow_(WC3_Night_Elf)",
+            "from": "Warcraft III: Reign of Chaos, Night Elf campaign, chapter 6: A Destiny of Flame and Sorrow",
+            "text": "A single relic poisoned Felwood: the Skull of Gul'dan, held by the dreadlord Tichondrius. The night elf Illidan cut down the demons around it to show his brother that they had no power over him. But he took the skull's magic for himself, became half a demon and killed the dreadlord with it. His brother banished him for the price he had paid."
+        },
+        {
+            "questId": "fw-055",
+            "zone": "felwood",
+            "title": "Winterfall Activity",
+            "article": "The Druids Arise (WC3 Night Elf)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/The_Druids_Arise_(WC3_Night_Elf)",
+            "from": "Warcraft III: Reign of Chaos, Night Elf campaign, chapter 4: The Druids Arise",
+            "text": "Some furbolgs left Ashenvale for Winterspring to get away from the corruption creeping through their home, but it caught up with them. Tyrande Whisperwind and Malfurion Stormrage found the tribe there, its warlord out of his mind and his once peaceful kin turned to murder. Tyrande saw no other cure than to end it by force."
+        },
+        {
+            "questId": "wp-002",
+            "zone": "western-plaguelands",
+            "title": "Alas, Andorhal",
+            "article": "Digging up the Dead (WC3 Undead)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Digging_up_the_Dead_(WC3_Undead)",
+            "from": "Warcraft III: Reign of Chaos, Undead campaign, chapter 2: Digging up the Dead",
+            "text": "Arthas came to Andorhal as a death knight to dig up the necromancer Kel'Thuzad, whom the Scourge meant to raise again. The rotting remains needed a vessel for the journey, and the urn he was sent to take held his own father's ashes. Uther, his old teacher, guarded it and died in its defense."
+        },
+        {
+            "questId": "wp-006",
+            "zone": "western-plaguelands",
+            "title": "Counting Out Time",
+            "article": "The Cult of the Damned (WC3 Human)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/The_Cult_of_the_Damned_(WC3_Human)",
+            "from": "Warcraft III: Reign of Chaos, Human campaign, chapter 4: The Cult of the Damned",
+            "text": "Lordaeron's harvest was sent out to the realm from Andorhal, and the necromancer Kel'Thuzad used that to spread the plague. By the time Prince Arthas and Jaina Proudmoore reached the granaries, his cult had shipped the tainted grain and they stood empty. The two hunted him down and killed him, and he died sure that it would change very little."
+        },
+        {
+            "questId": "wp-054",
+            "zone": "western-plaguelands",
+            "title": "Soulbound Keepsake",
+            "article": "The Runestone at Caer Darrow (WC2 Orc)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/The_Runestone_at_Caer_Darrow_(WC2_Orc)",
+            "from": "Warcraft II: Tides of Darkness, Orc campaign, mission 8: The Runestone at Caer Darrow",
+            "text": "Caer Darrow once guarded an elven runestone. In the Second War Gul'dan of the Horde found out about the huge stone and hoped it would bring trouble between the humans and their elven allies. The orcs crossed Darrowmere Lake, broke the castle on the island and took the stone for the Horde."
+        },
+        {
+            "questId": "wp-068",
+            "zone": "western-plaguelands",
+            "title": "Scarlet Subterfuge",
+            "article": "Tirion Fordring",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Tirion_Fordring",
+            "from": "Of Blood and Honor (Chris Metzen), Chapters 5 and 6",
+            "text": "Taelan was a child when his father was sent away. Tirion stood trial in Stratholme for striking Alliance soldiers, and his wife begged him to give the jury the answers it hoped for. He told the truth instead, so that his son would have an example to follow. It cost him his place in the Silver Hand, and he went home to pack and say goodbye."
+        },
+        {
+            "questId": "wp-074",
+            "zone": "western-plaguelands",
+            "title": "Unfinished Business",
+            "article": "March of the Scourge (WC3 Human)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/March_of_the_Scourge_(WC3_Human)",
+            "from": "Warcraft III: Reign of Chaos, Human campaign, chapter 5: March of the Scourge",
+            "text": "The Scourge army that came for Hearthglen in the Third War had risen in a single night. Worse, grain from Andorhal had already been shared out in the town, and Prince Arthas watched villagers drop asleep and rise again as zombies. He held the town against one assault after another, until Uther rode in with his knights and saved it."
+        },
+        {
+            "questId": "ep-022",
+            "zone": "eastern-plaguelands",
+            "title": "Redemption",
+            "article": "Tirion Fordring",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Tirion_Fordring",
+            "from": "Of Blood and Honor (Chris Metzen), Chapter 7",
+            "text": "Tirion Fordring turned on the guards of Stratholme to save an orc. Old Eitrigg was to be executed, and Tirion got him out of the city. When Eitrigg lay near death in the wilds, Tirion called on the Light, although its blessings had been taken from him, and it answered. Before he left with Thrall's Horde, the orc called Tirion his brother."
+        },
+        {
+            "questId": "ep-040",
+            "zone": "eastern-plaguelands",
+            "title": "Return to Nathanos",
+            "article": "Tyr's Hand (WC2 Human)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Tyr's_Hand_(WC2_Human)",
+            "from": "Warcraft II: Tides of Darkness, Human campaign, mission 8: Tyr's Hand",
+            "text": "In the Second War the peasants of Tyr's Hand rose in revolt, stirred up by spies from Alterac. With orcs close by, the Alliance saw no other way, and its soldiers put the rebels down by force. Afterwards the Knights of the Silver Hand were called in to keep watch over the town."
+        },
+        {
+            "questId": "ep-073",
+            "zone": "eastern-plaguelands",
+            "title": "Dead Man's Plea",
+            "article": "The Culling (WC3 Human)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/The_Culling_(WC3_Human)",
+            "from": "Warcraft III: Reign of Chaos, Human campaign, chapter 6: The Culling",
+            "text": "When Prince Arthas reached Stratholme, the plague was already in its people, and he ordered the whole city put to death before they could turn. Uther would not obey, so Arthas stripped him of his command, and Jaina Proudmoore walked away. Inside the walls the prince and the dreadlord Mal'Ganis then raced each other for the doomed townsfolk."
+        },
+        {
+            "questId": "ep-076",
+            "zone": "eastern-plaguelands",
+            "title": "River Ends",
+            "article": "Into the Realm Eternal (WC3 Undead)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Into_the_Realm_Eternal_(WC3_Undead)",
+            "from": "Warcraft III: Reign of Chaos, Undead campaign, chapter 3: Into the Realm Eternal",
+            "text": "The high elves of Quel'Thalas trusted their enchanted woods and gates to keep every enemy out. The death knight Arthas simply had his siege wagons break a path through the trees. Ranger-General Sylvanas Windrunner fought him all the way to the first elfgate, but the gate fell, and every elf who died made his undead army larger."
+        },
+        {
+            "questId": "ep-082",
+            "zone": "eastern-plaguelands",
+            "title": "The Truth Comes Crashing Down",
+            "article": "A New Power in Lordaeron (WC3 Undead)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/A_New_Power_in_Lordaeron_(WC3_Undead)",
+            "from": "Warcraft III: The Frozen Throne, Scourge campaign, chapter 6: A New Power in Lordaeron",
+            "text": "Balnazzar should have been dead already. When Sylvanas Windrunner took Lordaeron's capital from him, she ordered his brother Varimathras to kill him as a final proof of loyalty, though dreadlords are forbidden to slay each other. Varimathras seemed to obey, yet Balnazzar lived on and returned wearing the face of the Scarlet Crusade's leader."
+        },
+        {
+            "questId": "bs-084",
+            "zone": "burning-steppes",
+            "title": "General Drakkisath's Command",
+            "article": "Assault on Blackrock Spire (WC2 Human)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Assault_on_Blackrock_Spire_(WC2_Human)",
+            "from": "Warcraft II: Tides of Darkness, Human campaign, mission 13: Assault on Blackrock Spire",
+            "text": "Blackrock Spire cost the Alliance its commander. Near the end of the Second War, Anduin Lothar went there to meet the warchief Orgrim Doomhammer and never came back. The army he left behind laid siege to the fortress, and dwarven gryphon riders joined it to avenge him and their ravaged homeland."
+        },
+        {
+            "questId": "bl-027",
+            "zone": "blasted-lands",
+            "title": "The Grand Alliance",
+            "article": "Twilight of the Gods (WC3 Night Elf)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Twilight_of_the_Gods_(WC3_Night_Elf)",
+            "from": "Warcraft III: Reign of Chaos, Night Elf campaign, chapter 7: Twilight of the Gods",
+            "text": "Humans, orcs and night elves each held a camp on the slopes of Mount Hyjal, one behind the other. Their task was to slow the demon Archimonde while Malfurion Stormrage prepared a trap for him at the summit. Jaina Proudmoore's camp was the first in his path, and she left it only when it was lost."
+        },
+        {
+            "questId": "ss-018",
+            "zone": "swamp-of-sorrows",
+            "title": "The Missing Orders",
+            "article": "Rockard and Stonard (WC1 Human)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Rockard_and_Stonard_(WC1_Human)",
+            "from": "Warcraft: Orcs & Humans, Human campaign, mission 11: Rockard and Stonard",
+            "text": "Stonard was already an orc town in the First War. Together with its sister town Rockard it kept Blackrock Spire supplied, the stronghold of Warchief Blackhand. The human commanders saw the two towns as the last barrier on the way there and planned to destroy both."
+        },
+        {
+            "questId": "ws-055",
+            "zone": "winterspring",
+            "title": "Unsullied Owl Statuette",
+            "article": "Brothers in Blood (WC3 Night Elf)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/Brothers_in_Blood_(WC3_Night_Elf)",
+            "from": "Warcraft III: Reign of Chaos, Night Elf campaign, chapter 5: Brothers in Blood",
+            "text": "The Barrow Deeps were both a bedchamber and a prison. The druids of the claw slept there, and behind a sealed door Illidan had been locked away for ten thousand years. When the demons of the Burning Legion returned, Tyrande Whisperwind fought his jailers, the Watchers, to set him free, against the will of his brother Malfurion."
+        },
+        {
+            "questId": "mg-009",
+            "zone": "moonglade",
+            "title": "Aid from Moonglade",
+            "article": "The Awakening of Stormrage (WC3 Night Elf)",
+            "articleUrl": "https://wowpedia.fandom.com/wiki/The_Awakening_of_Stormrage_(WC3_Night_Elf)",
+            "from": "Warcraft III: Reign of Chaos, Night Elf campaign, chapter 3: The Awakening of Stormrage",
+            "text": "The druids were still asleep when the demons of the Burning Legion returned, and only the horn of Cenarius could wake them. Tyrande Whisperwind fought through an orc camp and three ancient guardians to win it from an isle in Moonglade. At its call Malfurion Stormrage rose from his barrow den, with the undead almost at the door."
         }
     ]
 }
